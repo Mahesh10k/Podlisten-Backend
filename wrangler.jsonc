@@ -1,0 +1,7 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "podlisten-backend",
+  "main": "server.js",
+  "compatibility_date": "2026-11-26"
+}
